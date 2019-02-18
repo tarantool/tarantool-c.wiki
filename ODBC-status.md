@@ -81,6 +81,7 @@ See also the [MYSQL_BIND][mysql_bind] description.
 When a return value is just an error indicator (0 or -1) it is not shown in the
 list below.
 
+```c
 // Prepare a SQL request
 tnt_stmt_init(stream) -> stmt
 tnt_stmt_prepare(stmt, q, len)
@@ -109,6 +110,7 @@ tnt_stmt_error(stmt, *len) -> char *
 
 // Free resources
 tnt_stmt_free(stmt)
+```
 
 #### Details
 
@@ -192,7 +194,7 @@ things here:
 * How to report that a value is null?
 * Which storage should the function expect for the INTEGER SQL type?
 
-I seee the two ways to handle the last problem:
+I see the two ways to handle the last problem:
 
 * Obligate a user to try with int64_t storage and do the second attempt in case
   of truncation error (but how a user will determine which value is
@@ -227,92 +229,112 @@ Based on [ODBC Function Summary][odbc_function_summary].
 
 ##### Connecting to a data source
 
-SQLAllocHandle
-SQLConnect
-SQLDriverConnect
-SQLBrowseConnect
+Function         | Supported? | Covered? | Notes
+---------------- | ---------- | -------- | -----
+SQLAllocHandle   |            |          |
+SQLConnect       |            |          |
+SQLDriverConnect |            |          |
+SQLBrowseConnect |            |          |
 
 ##### Obtaining information about a driver and data source
 
-SQLDataSources
-SQLDrivers
-SQLGetInfo
-SQLGetFunctions
-SQLGetTypeInfo
+Function        | Supported? | Covered? | Notes
+--------------- | ---------- | -------- | -----
+SQLDataSources  |            |          |
+SQLDrivers      |            |          |
+SQLGetInfo      |            |          |
+SQLGetFunctions |            |          |
+SQLGetTypeInfo  |            |          |
 
 ##### Setting and retrieving driver attributes
 
-SQLSetConnectAttr
-SQLGetConnectAttr
-SQLSetEnvAttr
-SQLGetEnvAttr
-SQLSetStmtAttr
-SQLGetStmtAttr
+Function          | Supported? | Covered? | Notes
+----------------- | ---------- | -------- | -----
+SQLSetConnectAttr |            |          |
+SQLGetConnectAttr |            |          |
+SQLSetEnvAttr     |            |          |
+SQLGetEnvAttr     |            |          |
+SQLSetStmtAttr    |            |          |
+SQLGetStmtAttr    |            |          |
 
 ##### Setting and retrieving descriptor fields
 
-SQLGetDescField
-SQLGetDescRec
-SQLSetDescField
-SQLSetDescRec
-SQLCopyDesc
+Function        | Supported? | Covered? | Notes
+--------------- | ---------- | -------- | -----
+SQLGetDescField |            |          |
+SQLGetDescRec   |            |          |
+SQLSetDescField |            |          |
+SQLSetDescRec   |            |          |
+SQLCopyDesc     |            |          |
 
 ##### Preparing SQL requests
 
-SQLPrepare
-SQLBindParameter
-SQLGetCursorName
-SQLSetCursorName
-SQLSetScrollOptions
+Function            | Supported? | Covered? | Notes
+------------------- | ---------- | -------- | -----
+SQLPrepare          |            |          |
+SQLBindParameter    |            |          |
+SQLGetCursorName    |            |          |
+SQLSetCursorName    |            |          |
+SQLSetScrollOptions |            |          |
 
 ##### Submitting requests
 
-SQLExecute
-SQLExecDirect
-SQLNativeSql
-SQLDescribeParam
-SQLNumParams
-SQLParamData
-SQLPutData
+Function         | Supported? | Covered? | Notes
+---------------- | ---------- | -------- | -----
+SQLExecute       |            |          |
+SQLExecDirect    |            |          |
+SQLNativeSql     |            |          |
+SQLDescribeParam |            |          |
+SQLNumParams     |            |          |
+SQLParamData     |            |          |
+SQLPutData       |            |          |
 
 ##### Retrieving results and information about results
 
-SQLRowCount
-SQLNumResultCols
-SQLDescribeCol
-SQLColAttribute
-SQLBindCol
-SQLFetch
-SQLFetchScroll
-SQLGetData
-SQLSetPos
-SQLBulkOperations
-SQLMoreResults
-SQLGetDiagField
-SQLGetDiagRec
+Function          | Supported? | Covered? | Notes
+----------------- | ---------- | -------- | -----
+SQLRowCount       |            |          |
+SQLNumResultCols  |            |          |
+SQLDescribeCol    |            |          |
+SQLColAttribute   |            |          |
+SQLBindCol        |            |          |
+SQLFetch          |            |          |
+SQLFetchScroll    |            |          |
+SQLGetData        |            |          |
+SQLSetPos         |            |          |
+SQLBulkOperations |            |          |
+SQLMoreResults    |            |          |
+SQLGetDiagField   |            |          |
+SQLGetDiagRec     |            |          |
 
 ##### Obtaining information about the data source's system tables (catalog functions)
 
-SQLColumnPrivileges
-SQLColumns
-SQLForeignKeys
-SQLPrimaryKeys
-SQLProcedureColumns
-SQLProcedures
-SQLSpecialColumns
-SQLStatistics
-SQLTablePrivileges
-SQLTables
+Function            | Supported? | Covered? | Notes
+------------------- | ---------- | -------- | -----
+SQLColumnPrivileges |            |          |
+SQLColumns          |            |          |
+SQLForeignKeys      |            |          |
+SQLPrimaryKeys      |            |          |
+SQLProcedureColumns |            |          |
+SQLProcedures       |            |          |
+SQLSpecialColumns   |            |          |
+SQLStatistics       |            |          |
+SQLTablePrivileges  |            |          |
+SQLTables           |            |          |
 
 ##### Terminating a statement
 
-SQLFreeStmt
-SQLCloseCursor
-SQLCancel
-SQLCancelHandle
-SQLEndTran
+Function        | Supported? | Covered? | Notes
+--------------- | ---------- | -------- | -----
+SQLFreeStmt     |            |          |
+SQLCloseCursor  |            |          |
+SQLCancel       |            |          |
+SQLCancelHandle |            |          |
+SQLEndTran      |            |          |
 
 ##### Terminating a connection
 
-SQLDisconnect
-SQLFreeHandle
+Function      | Supported? | Covered? | Notes
+------------- | ---------- | -------- | -----
+SQLDisconnect |            |          |
+SQLFreeHandle |            |          |
