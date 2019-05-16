@@ -302,48 +302,48 @@ SQLPutData       |     -      |   -      |
 
 Function          | Supported? | Covered? | Notes
 ----------------- | ---------- | -------- | -----
-SQLRowCount       |            |          |
-SQLNumResultCols  |            |          |
-SQLDescribeCol    |            |          |
-SQLColAttribute   |            |          |
-SQLBindCol        |            |          |
-SQLFetch          |            |          |
-SQLFetchScroll    |            |          |
-SQLGetData        |            |          |
-SQLSetPos         |            |          |
-SQLBulkOperations |            |          |
-SQLMoreResults    |            |          |
-SQLGetDiagField   |            |          |
-SQLGetDiagRec     |            |          |
+SQLRowCount       |     +      |    +/-   |
+SQLNumResultCols  |     +      |    +/-   |
+SQLDescribeCol    |     +      |    +/-   |
+SQLColAttribute   |     +      |   +/-    |
+SQLBindCol        |     +      |   +/-    |
+SQLFetch          |     +      |   +/-    |
+SQLFetchScroll    |     -      |   -      |
+SQLGetData        |     +      |   +/-    |
+SQLSetPos         |     -      |   -      |
+SQLBulkOperations |     -      |   -      |
+SQLMoreResults    |     -      |   -      |
+SQLGetDiagField   |     +      |   +/-    |
+SQLGetDiagRec     |     +      |   +/-    |
 
 ##### Obtaining information about the data source's system tables (catalog functions)
 
 Function            | Supported? | Covered? | Notes
 ------------------- | ---------- | -------- | -----
-SQLColumnPrivileges |            |          |
-SQLColumns          |            |          |
-SQLForeignKeys      |            |          |
-SQLPrimaryKeys      |            |          |
-SQLProcedureColumns |            |          |
-SQLProcedures       |            |          |
-SQLSpecialColumns   |            |          |
-SQLStatistics       |            |          |
-SQLTablePrivileges  |            |          |
-SQLTables           |            |          |
+SQLColumnPrivileges |     -      |    -     |
+SQLColumns          |     +      |    +/-   |
+SQLForeignKeys      |     -      |    -     |
+SQLPrimaryKeys      |     -      |    -     |
+SQLProcedureColumns |     -      |    -     |
+SQLProcedures       |     -      |    -     |
+SQLSpecialColumns   |     +      |   +/-    |
+SQLStatistics       |     +      |   +/-    |
+SQLTablePrivileges  |     -      |   -      |
+SQLTables           |     +      |   -      |
 
 ##### Terminating a statement
 
 Function        | Supported? | Covered? | Notes
 --------------- | ---------- | -------- | -----
-SQLFreeStmt     |            |          |
-SQLCloseCursor  |            |          |
-SQLCancel       |            |          |
-SQLCancelHandle |            |          |
-SQLEndTran      |            |          |
+SQLFreeStmt     |     +      |    -     |
+SQLCloseCursor  |     +      |    -     |
+SQLCancel       |     +      |    -     |
+SQLCancelHandle |     -      |    -     |
+SQLEndTran      |     +      |    -     |
 
 ##### Terminating a connection
 
 Function      | Supported? | Covered? | Notes
 ------------- | ---------- | -------- | -----
-SQLDisconnect |            |          |
-SQLFreeHandle |            |          |
+SQLDisconnect |     +      |   +/-    |
+SQLFreeHandle |     +      |   +/-    |
