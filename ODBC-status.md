@@ -270,21 +270,21 @@ SQLGetStmtAttr    |    +       |    -     |
 
 Function        | Supported? | Covered? | Notes
 --------------- | ---------- | -------- | -----
-SQLGetDescField |            |          |
-SQLGetDescRec   |            |          |
-SQLSetDescField |            |          |
-SQLSetDescRec   |            |          |
-SQLCopyDesc     |            |          |
+SQLGetDescField |     -      |    -     |
+SQLGetDescRec   |     -      |    -     |
+SQLSetDescField |     -      |    -     |
+SQLSetDescRec   |     -      |    -     |
+SQLCopyDesc     |     -      |    -     |
 
 ##### Preparing SQL requests
 
 Function            | Supported? | Covered? | Notes
 ------------------- | ---------- | -------- | -----
-SQLPrepare          |            |          |
-SQLBindParameter    |            |          |
-SQLGetCursorName    |            |          |
-SQLSetCursorName    |            |          |
-SQLSetScrollOptions |            |          |
+SQLPrepare          |     +      |    +/-   |
+SQLBindParameter    |     +      |    +/-   |
+SQLGetCursorName    |     -      |    -     |
+SQLSetCursorName    |     -      |    -     |
+SQLSetScrollOptions |     -      |    -     |
 
 ##### Submitting requests
 
