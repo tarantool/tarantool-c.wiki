@@ -221,9 +221,18 @@ functions right before performing a request (and check for holes here).
 #### API
 
 Here we'll track ODBC API support. Now it is just list of functions. When we'll
-have some coverage it will be updated with supporting information.
+have some coverage it will be updated with supporting information. Based on [ODBC Function Summary][odbc_function_summary].
 
-Based on [ODBC Function Summary][odbc_function_summary].
+Mind the designations:
+* If a function is supported ('+') then it is implemented and callable.
+* If a function is not supported ('-') then it is not implemented or is
+implemented with a stub which always returns error codes.
+* If a function is covered ('+') then it is covered with tests which ensures that
+function behavior satisfies API specification.
+* If a function is semi-covered ('+/-') then it has some tests, but is not
+fully covered.
+* If a function is not covered ('-'), then it does not have tests at all.
+
 
 [odbc_function_summary]: https://docs.microsoft.com/en-us/sql/odbc/reference/syntax/odbc-function-summary?view=sql-server-2017
 
@@ -231,10 +240,10 @@ Based on [ODBC Function Summary][odbc_function_summary].
 
 Function         | Supported? | Covered? | Notes
 ---------------- | ---------- | -------- | -----
-SQLAllocHandle   |            |          |
-SQLConnect       |            |          |
-SQLDriverConnect |            |          |
-SQLBrowseConnect |            |          |
+SQLAllocHandle   |     +      |   +/-    |
+SQLConnect       |     +       |  +/-        |
+SQLDriverConnect |     +       |  +/-        |
+SQLBrowseConnect |     -       |  -        |
 
 ##### Obtaining information about a driver and data source
 
