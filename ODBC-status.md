@@ -290,13 +290,13 @@ SQLSetScrollOptions |     -      |    -     |
 
 Function         | Supported? | Covered? | Notes
 ---------------- | ---------- | -------- | -----
-SQLExecute       |            |          |
-SQLExecDirect    |            |          |
-SQLNativeSql     |            |          |
-SQLDescribeParam |            |          |
-SQLNumParams     |            |          |
-SQLParamData     |            |          |
-SQLPutData       |            |          |
+SQLExecute       |     +      |   +/-    |
+SQLExecDirect    |     +      |   +/-    |
+SQLNativeSql     |     +      |   -      |
+SQLDescribeParam |     -      |   -      |
+SQLNumParams     |     +      |   -      |
+SQLParamData     |     -      |   -      |
+SQLPutData       |     -      |   -      |
 
 ##### Retrieving results and information about results
 
