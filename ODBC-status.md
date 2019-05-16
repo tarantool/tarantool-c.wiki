@@ -241,30 +241,30 @@ fully covered.
 Function         | Supported? | Covered? | Notes
 ---------------- | ---------- | -------- | -----
 SQLAllocHandle   |     +      |   +/-    |
-SQLConnect       |     +       |  +/-        |
-SQLDriverConnect |     +       |  +/-        |
-SQLBrowseConnect |     -       |  -        |
+SQLConnect       |     +      |   +/-    |
+SQLDriverConnect |     +      |   +/-    |
+SQLBrowseConnect |     -      |   -      |
 
 ##### Obtaining information about a driver and data source
 
 Function        | Supported? | Covered? | Notes
 --------------- | ---------- | -------- | -----
-SQLDataSources  |      -      |    -      |
-SQLDrivers      |      -      |    -      |
-SQLGetInfo      |      +      |    -      |
-SQLGetFunctions |      -      |    -      |
-SQLGetTypeInfo  |      +      |    +/-      |
+SQLDataSources  |      -     |    -     |
+SQLDrivers      |      -     |    -     |
+SQLGetInfo      |      +     |    -     |
+SQLGetFunctions |      -     |    -     |
+SQLGetTypeInfo  |      +     |    +/-   |
 
 ##### Setting and retrieving driver attributes
 
 Function          | Supported? | Covered? | Notes
 ----------------- | ---------- | -------- | -----
-SQLSetConnectAttr |            |          |
-SQLGetConnectAttr |            |          |
-SQLSetEnvAttr     |            |          |
-SQLGetEnvAttr     |            |          |
-SQLSetStmtAttr    |            |          |
-SQLGetStmtAttr    |            |          |
+SQLSetConnectAttr |    +       |    -     |
+SQLGetConnectAttr |    +       |    -     |
+SQLSetEnvAttr     |    -       |    -     |
+SQLGetEnvAttr     |    -       |    -     |
+SQLSetStmtAttr    |    -       |    -     |
+SQLGetStmtAttr    |    +       |    -     |
 
 ##### Setting and retrieving descriptor fields
 
