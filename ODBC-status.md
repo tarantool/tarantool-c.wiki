@@ -249,11 +249,11 @@ SQLBrowseConnect |     -       |  -        |
 
 Function        | Supported? | Covered? | Notes
 --------------- | ---------- | -------- | -----
-SQLDataSources  |            |          |
-SQLDrivers      |            |          |
-SQLGetInfo      |            |          |
-SQLGetFunctions |            |          |
-SQLGetTypeInfo  |            |          |
+SQLDataSources  |      -      |    -      |
+SQLDrivers      |      -      |    -      |
+SQLGetInfo      |      +      |    -      |
+SQLGetFunctions |      -      |    -      |
+SQLGetTypeInfo  |      +      |    +/-      |
 
 ##### Setting and retrieving driver attributes
 
